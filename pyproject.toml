@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rossmann-forecasting"
+version = "0.1.0"
+description = "Baseline pipeline for Rossmann daily sales forecasting"
+authors = [{name="Your Name"}]
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"

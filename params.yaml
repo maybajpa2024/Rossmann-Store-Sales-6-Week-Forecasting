@@ -1,0 +1,26 @@
+# Training hyperparameters and settings
+seed: 1337
+cv:
+  n_folds: 4
+  min_train_days: 150
+  gap_days: 7
+  fold_size_days: 28
+model:
+  type: lightgbm  # options: lightgbm, xgboost
+  params:
+    n_estimators: 1000
+    learning_rate: 0.05
+    subsample: 0.9
+    colsample_bytree: 0.9
+    max_depth: -1
+    min_child_samples: 20
+    reg_alpha: 0.0
+    reg_lambda: 0.0
+features:
+  categorical:
+    - StoreType
+    - Assortment
+    - StateHoliday
+  drop:
+    - Customers
+    - Open   # used as a filter, not a feature

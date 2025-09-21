@@ -1,0 +1,9 @@
+# future_calendar_template.csv
+# Provide a 42-day forward-looking calendar (or longer) per store.
+# Required columns:
+# Store,Date,Open,Promo,SchoolHoliday,StateHoliday
+# Example rows:
+Store,Date,Open,Promo,SchoolHoliday,StateHoliday
+1,2015-08-01,1,0,0,0
+1,2015-08-02,0,0,0,0
+1,2015-08-03,1,0,0,0
